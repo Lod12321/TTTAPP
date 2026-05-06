@@ -12,19 +12,17 @@ A real-time typing test that validates user input against reference text with im
 
 ## Project Requirements
 
-### Core Functionality (Must Have)
-- ✓ **Timer:** MM:SS:HH format, starts on first keystroke
-- ✓ **Input Validation:** Compare user input with origin text using `.substring()`
-- ✓ **Event Listeners:** `input` event for keyboard, `click` for reset button
-- ✓ **Reset Logic:** Clear textarea, reset timer, reset visual state
+### Core Functionality 
+- **Timer:** MM:SS:HH format, starts on first keystroke
+- **Input Validation:** Compare user input with origin text using `.substring()`
+- **Event Listeners:** `input` event for keyboard, `click` for reset button
+- **Reset Logic:** Clear textarea, reset timer, reset visual state
 
-### Advanced Features (Full Credit)
-- ✓ **Visual Feedback:** Blue (correct) → Red (typo) → Green (complete)
-- ✓ **LocalStorage:** Save & display top 3 fastest scores
-- ✓ **Random Paragraphs:** Array of 5+ texts, random selection on reset
-- ✓ **Performance Metrics:** WPM calculation & error counter
-
-See `Timed_Typing_Test.md` for complete grading rubric.
+### Advanced Features 
+- **Visual Feedback:** Blue (correct) → Red (typo) → Green (complete)
+- **LocalStorage:** Save & display top 3 fastest scores
+- **Random Paragraphs:** Array of 5+ texts, random selection on reset
+- **Performance Metrics:** WPM calculation & error counter
 
 ---
 
