@@ -1,8 +1,8 @@
 # Timed Typing Test App 
 
 ## Links
-Github Link:
-Live Link to pages:
+Github Link: https://github.com/Lod12321/TTTAPP.git
+Live Link to pages: https://lod12321.github.io/TTTAPP/
 
 ## Overview
 
@@ -276,12 +276,14 @@ function resetTest() {
 
 // Random paragraphs array
 const paragraphs = [
-    "The quick brown fox jumps over the lazy dog.",
-    "JavaScript is a versatile and powerful programming language.",
-    "Event listeners allow you to attach multiple functions to a single event.",
-    "The substring method extracts characters between two indices.",
-    "Local storage provides a way to persist data across browser sessions.",
-    "Words per minute measures typing speed and accuracy."
+  "The quick brown fox jumps over the lazy dog.",
+    "This is a quick typing test example in order to test if this code actually works.",
+    "Event listeners allow you to attach multiple functions to a single event without overwriting.",
+    "The substring method extracts characters between two indices without modifying the original.",
+    "I am writing to apply for the Executive Assistant position with ABC Company. I have over 10 years of experience as a professional executive assistant, and my skills and experience are a perfect match for this position.",
+    "Words per minute measures typing speed and accuracy in standardized tests.",
+    "Proper error handling and validation are essential for robust applications.",
+    "My background is in business administration and includes positions in companies that lack strong organizational structures. Thank you for your time and consideration."
 ];
 
 function loadRandomParagraph() {
